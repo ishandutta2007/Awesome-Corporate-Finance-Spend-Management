@@ -22,23 +22,14 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Ramp](https://ramp.com/)**  
-  **The controller stack: spend control, close automation, and the deepest ERP coverage.** **Free: $0/user/month** with unlimited cards, expense policy enforcement, and QuickBooks/Xero integrations . **Plus: $15/user/month** adds AI-driven expense reviews, NetSuite/Sage Intacct integrations, multi-entity support, and batch payments . **Eligibility**: U.S.-registered business with at least **$25,000 in a linked U.S. business bank account** . Best for finance teams wanting the most automated close workflow and ERP sync.
-
-- **[Brex](https://www.brex.com/)**  
-  **The consolidation play: cards, cash, bill pay, and travel on one platform.** **Essentials: $0/user/month** with global card acceptance, one local card program, and AI-powered custom rules . **Premium: $12/user/month** adds multiple expense policies, dynamic approval chains, and multi-entity support . **Eligibility**: U.S. EIN, U.S. incorporation . **Capital One completed its acquisition of Brex on April 7, 2026**, so roadmap risk is part of the decision . Best for global teams wanting high limits and startup-friendly underwriting.
-
-- **[NetSuite](https://www.netsuite.com/)**  
-  **Enterprise ERP with full financial management.** Covers general ledger, AP/AR, budgeting, and multi-subsidiary consolidation. Positioned for mid-market to enterprise organizations wanting a comprehensive cloud ERP. Pricing is quote-only with implementation costs typically significant.
-
-- **[Coupa](https://www.coupa.com/)**  
-  **Enterprise business spend management.** Covers procurement, invoicing, expense tracking, and contract management. Positioned for large organizations with complex approval workflows and supplier networks. Pricing is quote-only.
-
-- **[Rippling Finance Cloud](https://www.rippling.com/)**  
-  **Cards and spend management integrated into a unified HR, IT, and Finance platform.** Starting at **$8 per user/month** for the core platform. Combines corporate cards with payroll, devices, and app management—managing employee spending alongside HR operations . Best for companies already using Rippling for HR who want spending controls without a separate vendor.
-
-- **[Spendesk](https://www.spendesk.com/)**  
-  **European spend management platform with corporate cards.** Combines smart corporate cards, expense management, invoice processing, and approval workflows. **No active user fees**—pricing based on platform fee + transaction fees; help-center example shows **€299/month with 100 transactions** . Positioned for European companies wanting an integrated spend stack.
+| Product | Description | Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Ramp](https://ramp.com/)** | Spend control, close automation, and deep ERP coverage. | **$0/user/month** (Free); **$15/user/month** + platform fee (Plus). | **Free forever plan:** Unlimited virtual/physical cards, QuickBooks/Xero sync, bill pay, and treasury. Requires U.S. entity & ≥$25,000 in linked U.S. bank account. | **$60B** valuation (~$2B ARR) |
+| **[Rippling Finance Cloud](https://www.rippling.com/)** | Corporate cards, expense management, and bill pay unified with HR & IT. | Starts at **$8/employee/month** (Spend add-on) + ~$8/employee/month core platform + ~$40+/month base fee. | **No free tier or self-serve free trial:** Requires a custom sales demo and paid contract to access. | **$16.8B** valuation (~$1B+ ARR) |
+| **[NetSuite](https://www.netsuite.com/)** | Enterprise cloud ERP with general ledger, AP/AR, budgeting, and multi-subsidiary consolidation. | Starts at **$999–$1,500+/month** base fee + **$100–$200+/user/month** (Starter editions); $25k–$150k+ implementation. | **No permanent free tier or self-serve trial:** Guided product tours and time-bound, sample-data sandbox evaluations are available only via sales. | **$9.3B** (acquired by Oracle) |
+| **[Coupa](https://www.coupa.com/)** | Enterprise business spend management for procurement, invoicing, expenses, and contracts. | Starts at **~$20,000–$50,000/year** (single-module); median contract ~$94,000/year; $25k+ implementation. | **No free tier or free trial for buyers:** Requires a paid enterprise contract (suppliers get a limited free network tier). | **$8.0B** (acquired by Thoma Bravo; ~$818M ARR) |
+| **[Brex](https://www.brex.com/)** | Corporate cards, cash management, bill pay, and travel on one platform. | **$0/user/month** (Essentials); **$12/user/month** (Premium). | **Free forever plan (Essentials):** 1 local card program, up to 2 entities (1 global), standard accounting sync, and bill pay. Requires U.S. EIN/incorporation & equity funding or >$500k annual revenue. | **$5.15B** (acquired by Capital One; ~$700M ARR) |
+| **[Spendesk](https://www.spendesk.com/)** | European spend management platform with smart corporate cards, AP, and expense workflows. | **€299/month** base platform fee (example for 100 transactions) + variable transaction fees; $0 per active user. | **No free tier or self-serve free trial:** Requires a sales demo and paid contract to access. | **$1.1B–$1.5B** valuation (~$50M–$110M ARR) |
 
 ## Open-Source GitHub Projects
 
