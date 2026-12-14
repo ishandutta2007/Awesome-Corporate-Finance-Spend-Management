@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Finance-Spend-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Finance-Spend-Management?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Finance-Spend-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Finance-Spend-Management?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -47,30 +47,30 @@ The global Business Spend Management (BSM) and corporate spend software market i
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   **Modular open-source ERP & accounting suite (LGPL-3.0).** Covers accounting, invoicing, expenses, purchase orders, inventory, and multi-company consolidation. Self-hosted Community Edition is free, with optional Enterprise modules.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   **100% open-source ERP with full accounting and purchasing (GPL-3.0, Python/Frappe).** Includes general ledger, accounts payable/receivable, purchase orders, supplier management, asset tracking, and multi-currency support. Self-hosted via Docker or managed on Frappe Cloud.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   **Local-first, privacy-focused budgeting and expense tool (MIT).** Supports envelope budgeting, multi-device sync, and bank CSV/OFX imports—ideal for freelancers, solo founders, and small teams wanting zero cloud lock-in.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   **Mature self-hosted double-entry finance manager (AGPL-3.0).** Offers double-entry bookkeeping, budgets, rules, and rich reporting. Best suited for single-user or personal/solo-business transaction management.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   **Open-source invoicing, expense tracking, and vendor billing platform (Elastic-2.0).** Supports recurring invoices, expense categorization, time tracking, and payment gateway integrations for SMBs and agencies.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   **Free, open-source online accounting software for small businesses (GPL-3.0).** Handles cash flow, invoicing, billable expenses, vendor management, and tax reporting with a self-hosted web interface.
 
-- **[Apache OFBiz](https://github.com/apache/ofbiz-framework)** [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
+- **[Apache OFBiz](https://github.com/apache/ofbiz-framework)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
   **Enterprise-grade open-source procure-to-pay & ERP framework (Apache-2.0, Java).** Provides deep purchasing workflows—supplier agreements, quotes, POs, receiving, supplier invoices, and MRP integration.
 
-- **[Quarter](https://github.com/quarterso/quarter)** [![GitHub stars](https://img.shields.io/github/stars/quarterso/quarter?style=social&color=white)](https://github.com/quarterso/quarter/stargazers)  
+- **[Quarter](https://github.com/quarterso/quarter)** [![GitHub_Stars](https://img.shields.io/github/stars/quarterso/quarter?style=social&color=white)](https://github.com/quarterso/quarter/stargazers)  
   **Pre-release open-source spend control gateway for AI agents.** Holds worst-case cost of a call, enforces monthly spending caps, supports human approvals, and maintains a tamper-evident ledger.
 
 ## 🤝 How to Contribute
