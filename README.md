@@ -1,6 +1,6 @@
 # Awesome-Corporate-Finance-Spend-Management
 
-# Top Corporate Finance & Spend Management Ecosystem
+## Top Corporate Finance & Spend Management Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Spend Control, AP Automation & Self-Hosted Financial Operations*  
